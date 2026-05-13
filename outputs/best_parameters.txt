@@ -1,0 +1,4 @@
+Best Parameters from Grid Search CV:
+{'colsample_bytree': 0.8, 'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 80, 'subsample': 0.8}
+Best CV ROC-AUC Score: 0.7927
+Test ROC-AUC Score: 0.7897

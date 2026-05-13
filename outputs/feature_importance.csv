@@ -1,0 +1,9 @@
+feature,importance
+cloud_cover_percent,0.23937215
+visibility_km,0.21736155
+humidity_percent,0.15543202
+pressure_hpa,0.10439434
+wind_speed_kmh,0.08928666
+previous_day_rainfall_mm,0.07636755
+temperature_c,0.067251466
+month,0.05053426
